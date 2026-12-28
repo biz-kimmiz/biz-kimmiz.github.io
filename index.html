@@ -10,7 +10,7 @@
 <meta property="og:description" content="Kitobning uchinchi nashri bilan muallifning o‘zidan tanishing. Ro‘yxatdan o‘tish bepul.">
 <meta property="og:image" content="https://biz-kimmiz.github.io/img/cover.webp">
 <meta name="theme-color" content="#0D2A57">
-<!-- Meta Pixel: pastdagi '' ichiga pixel ID raqamini yozing. "Ro'yxatdan o'tish" tugmalari bosilganda Lead eventi yuboriladi. -->
+<!-- Meta Pixel: pastdagi '' ichiga pixel ID raqamini yozing. "Ro'yxatdan o'tish" tugmasi bosilganda Lead eventi yuboriladi. -->
 <script>
 window.PIXEL_ID = '';
 if (window.PIXEL_ID) {
@@ -32,220 +32,169 @@ fbq('track', 'PageView');
   }
   document.documentElement.dataset.d = d;
   window.BK_D = d;
-  window.BK_FONT = {1: 'Playfair+Display:wght@800;900', 2: 'Cormorant+Garamond:wght@600;700', 3: 'PT+Serif:wght@400;700'}[d];
+  window.BK_FONT = {1: 'Playfair+Display:wght@900', 2: 'Cormorant+Garamond:wght@700', 3: 'PT+Serif:wght@700'}[d];
+  window.BK_V = {
+    1: {img: 'img/cover.webp', w: 600, h: 883,
+        hook: 'Farzandingiz «Biz\u00a0kimmiz?» desa, nima deysiz?',
+        pts: ['Kitobning yozilish tarixi', 'Turkiylarning kelib chiqishi', 'Uchinchi nashrdagi yangiliklar']},
+    2: {img: 'img/mosque_t.webp', w: 900, h: 972,
+        hook: 'Tariximizni hali ham o‘zgalardan o‘rganyapmizmi?',
+        pts: ['G‘oliblar tarixni qanday yozgani', 'Islom millatimizni qanday yuksaltirgani', 'Uchinchi nashrda nima o‘zgargani']},
+    3: {img: 'img/flatlay_t.webp', w: 860, h: 1034,
+        hook: 'Ota-bobolarimiz kim bo‘lganini aniq bilasizmi?',
+        pts: ['Olam va insonning yaratilishi', 'Turkiylar Islomni qanday qabul qilgani', 'Kitobda yoritilgan asosiy mavzular']}
+  }[d];
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script>document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=' + window.BK_FONT + '&family=Onest:wght@400;500;600;700&display=swap">');</script>
 <style>
-:root{--bg:#fff;--bg2:#EEF4FC;--ink:#0D2A57;--mute:#4B5E7E;--accent:#2457C5;--accent-ink:#fff;--line:#D7E3F4;--gold:#B58C47;--display:"Playfair Display",Georgia,serif;--dw:900;--radius:999px;--card:#fff}
-:root[data-d="2"]{--bg:#fff;--bg2:#EEF5F8;--ink:#0B1F45;--mute:#4A5872;--accent:#133D9A;--line:#CFE0EA;--gold:#1C8CA8;--display:"Cormorant Garamond",Georgia,serif;--dw:700;--radius:6px}
-:root[data-d="3"]{--bg:#F4F7FB;--bg2:#E7EEF8;--ink:#10284D;--mute:#4E5F7B;--accent:#2F63A8;--line:#D3DDEB;--gold:#2F63A8;--display:"PT Serif",Georgia,serif;--dw:700;--radius:10px;--card:#FBFCFE}
+:root{--bg:#F5F9FE;--ink:#0D2A57;--mute:#4B5E7E;--accent:#2457C5;--line:#BFD3EE;--gold:#B58C47;--card:#fff;--display:"Playfair Display",Georgia,serif;--dw:900;--btnr:999px}
+:root[data-d="2"]{--bg:#fff;--ink:#0B1F45;--mute:#4A5872;--accent:#133D9A;--line:#C3D6E6;--gold:#1C8CA8;--display:"Cormorant Garamond",Georgia,serif;--dw:700;--btnr:8px}
+:root[data-d="3"]{--bg:#F4F7FB;--ink:#10284D;--mute:#4E5F7B;--accent:#2F63A8;--line:#C6D3E6;--gold:#2F63A8;--display:"PT Serif",Georgia,serif;--dw:700;--btnr:12px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:var(--display);font-weight:var(--dw);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
-h2{font-size:clamp(30px,6.4vw,44px);margin-bottom:18px}
-:root[data-d="2"] h2{font-size:clamp(36px,7.6vw,54px);line-height:.98}
-p{margin:0}
-.star{flex:none;width:14px;height:14px;color:var(--gold)}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+:root[data-d="1"] body{background:radial-gradient(90% 50% at 85% 45%,#DCE9FA 0,#DCE9FA00 70%),linear-gradient(180deg,#fff,#EEF4FC)}
+:root[data-d="2"] body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18' viewBox='0 0 36 18'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.6' stroke-width='1.1'%3E%3Crect x='12' y='3' width='12' height='12'/%3E%3Crect x='12' y='3' width='12' height='12' transform='rotate(45 18 9)'/%3E%3C/g%3E%3C/svg%3E") 0 0/36px 18px repeat-x,linear-gradient(#133D9A,#133D9A) 0 0/100% 18px no-repeat,linear-gradient(180deg,#fff 30%,#EEF5F8)}
+:root[data-d="3"] body{background:linear-gradient(180deg,#F4F7FBe8,#F4F7FBe0 45%,#F4F7FBf6),url(img/map2.webp) center/cover no-repeat,#F4F7FB}
+p,h1,h2,ul{margin:0}
 
-.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-.brand{font-weight:700;font-size:15px;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:8px}
-.brand i{display:grid;place-items:center;width:28px;height:28px;border-radius:7px;background:var(--ink);color:#fff;font-style:normal;font-family:var(--display);font-size:17px}
-.toplink{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
+.screen{min-height:100vh;min-height:100svh;max-width:460px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(10px,1.6svh,15px);padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+:root[data-d="2"] .screen{padding-top:calc(18px + max(12px,env(safe-area-inset-top)))}
 
-.hero{position:relative;padding:8px 0 48px;overflow:hidden}
-.hero .wrap{display:grid;gap:28px;align-items:center}
-.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.06em;background:var(--card)}
+.chip{align-self:flex-start;display:inline-flex;gap:6px;padding:6px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-size:12.5px;font-weight:700;letter-spacing:.05em;line-height:1.3}
 .chip b{color:var(--accent)}
-.hero h1{margin:18px 0 14px;font-size:clamp(54px,15vw,104px);line-height:.92}
-:root[data-d="2"] .hero h1{font-size:clamp(64px,18vw,124px);line-height:.86}
-:root[data-d="3"] .hero h1{font-size:clamp(50px,13vw,92px)}
-.lead{font-size:clamp(18px,4.6vw,22px);line-height:1.4;max-width:30ch;color:var(--ink)}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:var(--radius);background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 10px 24px color-mix(in srgb,var(--accent) 28%,transparent);transition:transform .15s,background .15s}
-.btn:hover{background:color-mix(in srgb,var(--accent) 86%,#000)}
+:root[data-d="2"] .chip{border-radius:4px;border-color:var(--accent);color:var(--accent)}
+:root[data-d="3"] .chip{border-radius:8px}
+
+h1{font-family:var(--display);font-weight:var(--dw);font-size:clamp(25px,7.1vw,32px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+:root[data-d="2"] h1{font-size:clamp(31px,8.8vw,40px);line-height:.98;letter-spacing:0}
+:root[data-d="3"] h1{font-size:clamp(26px,7.4vw,33px);line-height:1.1}
+.lead{margin-top:-4px;font-size:16px;line-height:1.4}
+
+.mid{flex:1 1 auto;min-height:max(230px,34svh);display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.art{position:relative;margin-bottom:22px}
+.art img{display:block}
+.plate{position:absolute;left:0;right:0;bottom:-22px;width:max-content;max-width:100%;margin:0 auto;z-index:3;display:grid;justify-items:center;padding:5px 12px 6px;background:var(--ink);color:#fff;box-shadow:0 6px 16px #0D2A5733;border-radius:8px;text-align:center}
+.plate b{font-size:13.5px;line-height:1.2;white-space:nowrap}
+.plate span{font-size:11px;line-height:1.2;font-weight:600;opacity:.75;white-space:nowrap}
+
+:root[data-d="1"] .art{perspective:1100px;border-radius:20px;background:radial-gradient(closest-side at 50% 50%,#fff 25%,#ffffff00 100%),linear-gradient(160deg,#D6E5F9,#EEF4FC 60%,#E3ECF8)}
+:root[data-d="1"] .art img{position:absolute;inset:12px 12px 20px;margin:auto;width:auto;height:auto;max-width:calc(100% - 24px);max-height:calc(100% - 32px);border-radius:3px 9px 9px 3px;transform:rotateY(-12deg) rotateX(2deg);box-shadow:-2px 0 0 #0B2148,-8px 0 0 #102C5C,18px 26px 44px #0D2A5738}
+
+:root[data-d="2"] .art{margin:7px 7px 29px}
+:root[data-d="2"] .art img{position:absolute;inset:0;margin:auto auto 0;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:cover;border:5px solid #fff;border-radius:999px 999px 12px 12px / 34% 34% 12px 12px;outline:1.5px solid var(--accent);outline-offset:5px;box-shadow:0 18px 40px #0B1F4524;background:#E8EEF3}
+:root[data-d="2"] .plate{background:var(--accent)}
+
+:root[data-d="3"] .art img{position:absolute;inset:4px;margin:auto auto 0;width:auto;height:auto;max-width:calc(100% - 8px);max-height:calc(100% - 8px);object-fit:cover;border:7px solid #fff;border-radius:10px;box-shadow:0 1px 0 #10284D14,0 18px 40px #10284D26;transform:rotate(1.2deg);background:#EEE9E0}
+.datecard{display:none}
+:root[data-d="3"] .datecard{display:flex;position:absolute;left:var(--dl,-6px);top:var(--dt,-6px);z-index:3;align-items:center;gap:9px;padding:7px 11px 7px 9px;background:var(--ink);color:#fff;border-radius:10px;box-shadow:0 10px 24px #10284D40;transform:rotate(-3deg)}
+.datecard b{font-family:var(--display);font-size:32px;line-height:.9}
+.datecard span{font-size:11.5px;line-height:1.25;font-weight:600}
+
+.learn{align-self:center}
+.learn h2{margin:0 0 10px;font-size:14px;line-height:1.3;font-weight:700}
+.learn ul{list-style:none;padding:0;display:grid;gap:10px}
+.learn li{font-size:14px;line-height:1.3;padding-top:8px;border-top:2px solid var(--accent)}
+:root[data-d="1"] .learn li{border-top-color:var(--gold)}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 26px;border-radius:var(--btnr);background:var(--accent);color:#fff;font-weight:700;font-size:18px;text-decoration:none;white-space:nowrap;flex:none;box-shadow:0 10px 22px color-mix(in srgb,var(--accent) 30%,transparent);transition:background .15s,transform .15s}
+.btn:hover{background:color-mix(in srgb,var(--accent) 85%,#000)}
 .btn:active{transform:scale(.98)}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.btn svg{width:22px;height:22px}
-.when{font-size:14px;color:var(--mute);line-height:1.4}
-.when b{color:var(--ink)}
-.art{position:relative;justify-self:center;width:100%;max-width:420px}
+.btn svg{width:22px;height:22px;flex:none}
+.note{margin-top:-4px;text-align:center;font-size:13px;color:var(--mute)}
+.note b{color:var(--ink)}
 
-:root[data-d="1"] .hero{background:radial-gradient(60% 50% at 80% 30%,#DCE9FA 0,transparent 70%),radial-gradient(50% 40% at 10% 90%,#E8F0FB 0,transparent 70%),linear-gradient(180deg,#fff,#F3F7FD)}
-:root[data-d="1"] .art{perspective:1200px;padding:10px 0}
-:root[data-d="1"] .art::before{content:"";position:absolute;inset:6% -12% -4%;background:radial-gradient(closest-side,#fff 30%,#ffffff00),radial-gradient(40% 30% at 30% 70%,#DDE8F7,#ffffff00);filter:blur(6px);z-index:0}
-:root[data-d="1"] .art img{position:relative;z-index:1;width:76%;margin:0 auto;border-radius:4px 10px 10px 4px;transform:rotateY(-16deg) rotateX(3deg);box-shadow:-2px 0 0 #0B2148,-10px 0 0 #102C5C,24px 34px 60px #0D2A5733}
-
-.tiles{display:none}
-:root[data-d="2"] .tiles{display:block;height:22px;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22' viewBox='0 0 44 22'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.55' stroke-width='1.2'%3E%3Crect x='14' y='3' width='16' height='16'/%3E%3Crect x='14' y='3' width='16' height='16' transform='rotate(45 22 11)'/%3E%3C/g%3E%3C/svg%3E") 0 0/44px 22px repeat-x}
-:root[data-d="2"] .hero{background:linear-gradient(180deg,#fff 0,#F2F8FA 100%)}
-:root[data-d="2"] .art img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:999px 999px 14px 14px / 46% 46% 14px 14px;border:6px solid #fff;outline:1.5px solid var(--accent);outline-offset:6px;box-shadow:0 24px 50px #0B1F4524}
-:root[data-d="2"] .chip{border-radius:6px;border-color:var(--accent);color:var(--accent)}
-
-:root[data-d="3"] .hero{background:linear-gradient(180deg,#F4F7FBee,#F4F7FB 92%),url(img/map.webp) center/cover no-repeat}
-:root[data-d="3"] .art img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:10px solid #fff;box-shadow:0 1px 0 #10284D14,0 22px 50px #10284D22;transform:rotate(1.5deg)}
-.datecard{display:none}
-:root[data-d="3"] .datecard{display:flex;position:absolute;left:-6px;bottom:-14px;z-index:2;align-items:center;gap:12px;padding:10px 16px 10px 12px;background:var(--ink);color:#fff;border-radius:10px;box-shadow:0 12px 30px #10284D40;transform:rotate(-2deg)}
-.datecard b{font-family:var(--display);font-size:44px;line-height:.9}
-.datecard span{font-size:13px;line-height:1.25;font-weight:600}
-
-section{padding:56px 0}
-.learn{background:var(--bg2)}
-.learn ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.learn li{display:flex;gap:14px;padding:18px 0;border-top:1.5px solid var(--line)}
-.learn li:last-child{border-bottom:1.5px solid var(--line)}
-.learn .star{margin-top:6px}
-.learn h3{font-family:Onest,system-ui,sans-serif;font-weight:700;font-size:19px;line-height:1.3;letter-spacing:0;margin-bottom:4px}
-.learn p{color:var(--mute)}
-.book .wrap,.author .wrap{display:grid;gap:28px;align-items:center}
-.book .pic img{width:100%;border-radius:12px;box-shadow:0 18px 44px #0D2A571f}
-:root[data-d="3"] .book .pic img{width:72%;margin:0 auto;border-radius:3px 9px 9px 3px;box-shadow:-8px 0 0 #102C5C,20px 28px 50px #10284D30}
-.book p+p{margin-top:12px}
-.topics{list-style:none;margin:16px 0;padding:0;display:grid;gap:8px}
-.topics li{display:flex;gap:10px;align-items:baseline}
-.topics .star{width:11px;height:11px;transform:translateY(1px)}
-blockquote{margin:22px 0 0;padding:16px 0 0;border-top:1.5px solid var(--line);font-family:var(--display);font-weight:var(--dw);font-size:clamp(24px,5.4vw,32px);line-height:1.2}
-blockquote cite{display:block;margin-top:6px;font:500 14px/1.4 Onest,system-ui,sans-serif;color:var(--mute);font-style:normal}
-.author{background:var(--bg2)}
-.author .pic img{width:100%;max-width:380px;margin:0 auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:12px}
-:root[data-d="2"] .author .pic img{border-radius:999px 999px 12px 12px / 40% 40% 12px 12px}
-.author .name{font-family:var(--display);font-weight:var(--dw);font-size:clamp(24px,5.6vw,32px);line-height:1.1;margin-bottom:4px}
-.author .role{color:var(--accent);font-weight:700;margin-bottom:14px}
-.author p+p{margin-top:12px}
-.join{background:var(--ink);color:#fff;text-align:center}
-.join h2{color:#fff}
-.join p{max-width:44ch;margin:0 auto;color:#D7E2F3}
-.join .btn{margin-top:26px;background:#fff;color:var(--ink);box-shadow:none}
-.join .btn:hover{background:#E8EFFA}
-.join .when{color:#AFC2DE;margin-top:14px}
-footer{padding:22px 0 96px;font-size:13px;color:var(--mute)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
-
-.sticky{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:10;transform:translateY(140%);transition:transform .25s}
-.sticky.on{transform:none}
-.sticky .btn{width:100%}
+@media(max-width:899px) and (max-aspect-ratio:10/19){
+  .mid{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:16px}
+  .learn{align-self:end}
+  .learn h2{margin-bottom:8px}
+  .learn ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .learn li{font-size:13.5px}
+}
+@media(max-height:660px){
+  .lead{font-size:14.5px}
+  .learn h2{font-size:13px;margin-bottom:6px}
+  .learn ul{gap:7px}
+  .learn li{font-size:13px;padding-top:6px}
+  h1{font-size:clamp(23px,6.6vw,29px)}
+  :root[data-d="2"] h1{font-size:clamp(28px,8vw,36px)}
+  :root[data-d="3"] h1{font-size:clamp(23px,6.6vw,29px)}
+  .btn{min-height:52px}
+  .mid{min-height:200px}
+}
+@media(max-width:340px){.learn li{font-size:12.5px}.learn h2{font-size:12.5px}.chip{font-size:11.5px}.plate b{font-size:12.5px}}
 
 @media(min-width:900px){
-  .hero{padding:24px 0 80px}
-  .hero .wrap{grid-template-columns:1.1fr .9fr;gap:48px}
-  :root[data-d="1"] .hero .wrap{grid-template-columns:1.15fr .85fr}
-  .learn ul{grid-template-columns:repeat(3,1fr);gap:0 32px}
-  .learn li,.learn li:last-child{border-bottom:none;flex-direction:column;gap:10px}
-  .book .wrap{grid-template-columns:.9fr 1.1fr;gap:56px}
-  .author .wrap{grid-template-columns:.8fr 1.2fr;gap:56px}
-  section{padding:88px 0}
-  .sticky{display:none}
-  footer{padding-bottom:28px}
+  .screen{max-width:1100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);grid-template-rows:1fr auto auto auto auto auto auto 1fr;grid-template-areas:". art" "chip art" "h1 art" "lead art" "learn art" "btn art" "note art" ". art";column-gap:64px;row-gap:20px;padding:40px 48px}
+  :root[data-d="2"] .screen{padding-top:46px;padding-bottom:28px}
+  .chip{grid-area:chip;justify-self:start}
+  h1{grid-area:h1;font-size:46px}
+  :root[data-d="2"] h1{font-size:50px}
+  :root[data-d="3"] h1{font-size:44px}
+  .lead{grid-area:lead;font-size:20px;max-width:30ch}
+  .mid{display:contents}
+  .learn{grid-area:learn;margin-top:8px;align-self:start}
+  .learn ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .learn h2{font-size:16px}
+  .learn li{font-size:15px}
+  .btn{grid-area:btn;justify-self:start;margin-top:6px;padding:0 34px}
+  .note{grid-area:note;text-align:left}
+  .art{grid-area:art;align-self:center;height:min(640px,calc(100svh - 90px));min-height:460px}
+  :root[data-d="2"] .art{height:min(500px,calc(100svh - 110px))}
+  :root[data-d="3"] .art{height:min(570px,calc(100svh - 100px))}
+  .plate b{font-size:16px}
+  .plate span{font-size:12px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.sticky{transition:none}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
 </style>
 </head>
 <body>
-<div class="tiles" aria-hidden="true"></div>
-<header class="wrap top">
-  <a class="brand" href="#"><i>F</i>Farabi nashr</a>
-  <a class="toplink tg" href="https://t.me/FarabiNashr">Telegram kanal</a>
-</header>
+<main class="screen">
+  <p class="chip"><b>10-YANVAR</b> | ONLAYN TAQDIMOT</p>
+  <h1 id="hook">Farzandingiz «Biz&nbsp;kimmiz?» desa, nima deysiz?</h1>
+  <p class="lead"><b>«Biz&nbsp;kimmiz?»</b> kitobining uchinchi nashri bilan muallifning o‘zidan tanishing!</p>
 
-<main>
-  <section class="hero" id="top">
-    <div class="wrap">
-      <div>
-        <p class="chip"><b>10-YANVAR</b> | ONLAYN TAQDIMOT</p>
-        <h1>«Biz kimmiz?»</h1>
-        <p class="lead">Kitobning uchinchi nashri bilan muallifning o‘zidan tanishing!</p>
-        <div class="cta">
-          <a class="btn tg" id="heroBtn" href="https://t.me/FarabiNashr">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13.1 1.2 11.6c-1.1-.3-1.1-1.1.2-1.6L20.5 2.6c.9-.3 1.7.2 1.4 1.7Z"/></svg>
-            Bepul ro‘yxatdan o‘tish
-          </a>
-          <p class="when"><b>10-yanvar, soat 20:00</b><br>Efir havolasi Telegram kanalda</p>
-        </div>
-      </div>
-      <div class="art">
-        <img id="heroImg" alt="«Biz kimmiz?» kitobining uchinchi nashri" width="600" height="883" fetchpriority="high">
-        <script>
-          document.getElementById('heroImg').src = {1: 'img/cover.webp', 2: 'img/mosque.webp', 3: 'img/flatlay.webp'}[window.BK_D];
-        </script>
-        <div class="datecard" aria-hidden="true"><b>10</b><span>yanvar<br>soat 20:00</span></div>
-      </div>
-    </div>
-  </section>
+  <div class="mid">
+  <div class="art">
+    <img id="heroImg" alt="«Biz kimmiz?» kitobining uchinchi nashri" width="600" height="883" decoding="async" fetchpriority="high">
+    <p class="plate"><span>kitob muallifi</span><b>Xojiakbar Ibrohim</b></p>
+    <div class="datecard" aria-hidden="true"><b>10</b><span>yanvar<br>soat 20:00</span></div>
+  </div>
 
-  <section class="learn">
-    <div class="wrap">
-      <h2>Taqdimot davomida nimalarni bilib olasiz?</h2>
-      <ul>
-        <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>
-          <div><h3>Kitobning yozilish tarixi</h3><p>Kitob qanday g‘oyadan boshlangani va qanday yozilganini muallifning o‘zidan eshitasiz.</p></div></li>
-        <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>
-          <div><h3>Kitobda yoritilgan asosiy mavzular</h3><p>Olam va insonning yaratilishi, turkiylarning kelib chiqishi, Islom va tariximiz.</p></div></li>
-        <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>
-          <div><h3>Uchinchi nashrdagi yangiliklar</h3><p>Yangi nashrda nimalar qo‘shilgani va o‘zgarganini birinchilardan bo‘lib bilasiz.</p></div></li>
-      </ul>
-    </div>
-  </section>
+  <div class="learn">
+    <h2>Taqdimot davomida nimalarni bilib olasiz?</h2>
+    <ul id="pts">
+      <li>Kitobning yozilish tarixi</li>
+      <li>Kitobda yoritilgan asosiy mavzular</li>
+      <li>Uchinchi nashrdagi yangiliklar</li>
+    </ul>
+  </div>
+  </div>
+  <script>
+    (() => {
+      const v = window.BK_V; if (!v) return;
+      const im = document.getElementById('heroImg');
+      im.width = v.w; im.height = v.h; im.src = v.img;
+      document.getElementById('hook').textContent = v.hook;
+      document.getElementById('pts').innerHTML = v.pts.map(t => '<li>' + t + '</li>').join('');
+            const card = document.querySelector('.datecard');
+      if (window.BK_D === '3' && card) {
+        const put = () => { card.style.setProperty('--dl', (im.offsetLeft - 10) + 'px'); card.style.setProperty('--dt', (im.offsetTop - 8) + 'px'); };
+        im.addEventListener('load', put); addEventListener('resize', put); put();
+        if ('ResizeObserver' in window) new ResizeObserver(put).observe(im.parentNode);
+      }
+    })();
+  </script>
 
-  <section class="book">
-    <div class="wrap">
-      <div class="pic"><img id="bookImg" alt="«Biz kimmiz?» kitobi" width="1000" height="1250" loading="lazy">
-        <script>
-          document.getElementById('bookImg').src = {1: 'img/flatlay.webp', 2: 'img/flatlay.webp', 3: 'img/cover.webp'}[window.BK_D];
-        </script>
-      </div>
-      <div>
-        <h2>Kitob haqida</h2>
-        <p>«Biz kimmiz?» olam paydo bo‘lishidan bugungi kungacha bo‘lgan tariximizdagi eng muhim jarayonlarni bitta yaxlit manzara sifatida ko‘rishga chorlaydi. Uchinchi nashr «Papani tiz cho‘ktirgan millat» nomi bilan chiqmoqda.</p>
-        <ul class="topics">
-          <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>Koinot, Yer va insonning yaratilishi</li>
-          <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>Turkiylarning kelib chiqishi va Islomni qabul qilishi</li>
-          <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>G‘oliblar tarixiy xotirani qanday shakllantirgani</li>
-          <li><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="3" width="10" height="10"/><rect x="3" y="3" width="10" height="10" transform="rotate(45 8 8)"/></g></svg>Islom millatimizni buyuklik sari qanday yetaklagani</li>
-        </ul>
-        <p>Qarashlar tarixiy dalillar va tanqidiy tafakkur asosida qayta ko‘rib chiqiladi. Kitobni o‘qib bo‘lgach, dunyoga, tarixga va o‘zligingizga qarashingizda yangi ufqlar ochiladi.</p>
-        <blockquote>Xotira bor ekan, tirikdir millat.<cite>Kitobning birinchi sahifasidan</cite></blockquote>
-      </div>
-    </div>
-  </section>
-
-  <section class="author">
-    <div class="wrap">
-      <div class="pic"><img src="img/page.webp" alt="«Biz kimmiz?» kitobining «So‘zning avvali» sahifasi" width="900" height="1200" loading="lazy"></div>
-      <div>
-        <h2>Muallif haqida</h2>
-        <p class="name">Xojiakbar Ibrohim</p>
-        <p class="role">«Biz kimmiz?» kitobi muallifi</p>
-        <p>Taqdimotda muallifning o‘zi kitob qanday yozilgani, unda qaysi savollarga javob izlagani va uchinchi nashrda nimalar yangilanganini so‘zlab beradi.</p>
-        <p>Savollaringizni ham jonli efirda to‘g‘ridan-to‘g‘ri muallifga berishingiz mumkin.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="join" id="join">
-    <div class="wrap">
-      <h2>Bepul ro‘yxatdan o‘tish</h2>
-      <p>Taqdimot onlayn bo‘lib o‘tadi. Jonli efir havolasi Telegram kanalda e’lon qilinadi. Kanalga qo‘shiling va bildirishnomani yoqib qo‘ying.</p>
-      <a class="btn tg" href="https://t.me/FarabiNashr">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13.1 1.2 11.6c-1.1-.3-1.1-1.1.2-1.6L20.5 2.6c.9-.3 1.7.2 1.4 1.7Z"/></svg>
-        Telegram kanalga qo‘shilish
-      </a>
-      <p class="when">10-yanvar, soat 20:00, onlayn</p>
-    </div>
-  </section>
+  <a class="btn tg" href="https://t.me/FarabiNashr">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.1 13.1 1.2 11.6c-1.1-.3-1.1-1.1.2-1.6L20.5 2.6c.9-.3 1.7.2 1.4 1.7Z"/></svg>
+    Bepul ro‘yxatdan o‘tish
+  </a>
+  <p class="note"><b>10-yanvar, soat 20:00.</b> Efir havolasi Telegram kanalda</p>
 </main>
-
-<footer>
-  <div class="wrap"><span>© Farabi nashr</span><span>«Biz kimmiz?», uchinchi nashr</span></div>
-</footer>
-
-<div class="sticky" id="sticky">
-  <a class="btn tg" href="https://t.me/FarabiNashr">Bepul ro‘yxatdan o‘tish</a>
-</div>
 
 <script>
 {
@@ -267,17 +216,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
       location.href = app;
       setTimeout(() => { if (!document.hidden && Date.now() - t0 < 2500) location.href = web; }, 800);
     });
-  }
-    const sticky = document.getElementById('sticky');
-  const watch = [document.getElementById('heroBtn'), document.getElementById('join')];
-  if ('IntersectionObserver' in window) {
-    const seen = new Map();
-    const io = new IntersectionObserver(es => {
-      for (const e of es) seen.set(e.target, e.isIntersecting);
-      const anyVisible = [...seen.values()].some(Boolean);
-      sticky.classList.toggle('on', !anyVisible && window.scrollY > 200);
-    });
-    watch.forEach(el => el && io.observe(el));
   }
 }
 </script>
