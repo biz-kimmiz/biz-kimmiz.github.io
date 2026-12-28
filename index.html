@@ -32,22 +32,25 @@ fbq('track', 'PageView');
   }
   document.documentElement.dataset.d = d;
   window.BK_D = d;
-  window.BK_FONT = {1: 'Playfair+Display:wght@900', 2: 'Cormorant+Garamond:wght@700', 3: 'PT+Serif:wght@700'}[d];
+  window.BK_FONT = {1: 'fonts/playfair-900.woff2', 2: 'fonts/cormorant-700.woff2', 3: 'fonts/ptserif-700.woff2'}[d];
   window.BK_V = {
-    1: {img: 'img/cover.webp', w: 600, h: 883,
+    1: {img: 'img/cover.webp', w: 600, h: 883, lq: 'UklGRvIAAABXRUJQVlA4IOYAAACwBQCdASoUAB0APu1krE+ppSQiMBgIATAdiUAWcDGSjKFDGKy3rapYEwXzleakrwtk2EIuaAAA/tasvzPmSxYzkvH7VTM55tsHNmneI9FkG6exIupJ/k1aWb7BkblEfWgKJc/2Ym8rbONmwHvvoZU27FKW0vE/KIPlkkLcVEzXhDrJsD9tBDsYthn/MkgFeoaDV5IEi6EUPl1U0rPQ/RePW9JllAOGFgPizqIrb97Z3w8tj0qtfO9INe1Ih5no0jZ+ZNeb9wOce9UjF78i4fTqWtcPxsr5PS5ZqtsBOu26thDwoPcMAA==',
         hook: '2027-yilni qaysi kitob bilan boshlashni bilmayapsizmi?',
         pts: ['Turkiylarning kelib chiqishi', 'Islom millatimizni qanday yuksaltirgani', 'Uchinchi nashrdagi yangiliklar']},
-    2: {img: 'img/mosque_t.webp', w: 900, h: 972,
-        hook: 'Farzandingizga tariximizni qaysi kitob bilan o‘rgatasiz?',
+    2: {img: 'img/mosque_m.webp', w: 760, h: 820, lq: 'UklGRs4AAABXRUJQVlA4IMIAAAAQBQCdASoUABYAPu1qrlCppaQiqAqpMB2JYgC+Wf/gDqawNO76QqJvG5PxiPhFA/oAAPnznJg9nKF4lCpt0+jmJJIXIT6QdG0VxNpDsDoyuTxrUh631c8sJOBMtqGbip872epvvJD90k+XAxLFTFaUjtIHvpr3RY3/XrypTlIM8GaO0ziD+fpBHisK4y+apXeFSlsHh2aBKcynOOUdG/zt2c85+tW+R34J4nel8fF5CV7Q0UalD9BRlIFVxox/POkAAA==',
+        hook: 'Qaysi kitobni o‘qishni bilmayapsizmi?',
         pts: ['G‘oliblar tarixni qanday talqin qilgani', 'Tariximiz va Islomning bog‘liqligi', 'Kitobning yozilish tarixi']},
-    3: {img: 'img/flatlay_t.webp', w: 860, h: 1034,
+    3: {img: 'img/flatlay_m.webp', w: 760, h: 914, lq: 'UklGRtoAAABXRUJQVlA4IM4AAABQBQCdASoUABgAPu1qrlCppaQiqAqpMB2JQBbZMZtMwv0Mzt6zodIbAc2gro2X/lYE/aAA/pao6788NcqsW/H08/okWx2v6gUWG/WO6UWNus6uLqwZ+6+o7B7dc+VEoscY9faGLjxnl2rJezLv7svypLHBrLnrOeYohA6hfnEOHQTVG6IQhBS8cBBQob294de9cUezg79iTMYf6n/BhY2nU8M8xnvNCf/Vw5WrLMh6jKW5SVvzQ2iX3iiPf8fDiMq6Jf27DPIfXD6FCAAAAA==',
         hook: 'Tarixni qaysi kitobdan boshlab o‘qishni bilmayapsizmi?',
         pts: ['Koinot, Yer va insonning yaratilishi', 'Turkiylar Islomni qanday qabul qilgani', 'Kitobda yoritilgan asosiy mavzular']}
   }[d];
+    const pre = (href, as) => { const l = document.createElement('link'); l.rel = 'preload'; l.as = as; l.href = href;
+    if (as === 'font') { l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; } else { l.fetchPriority = 'high'; }
+    document.head.appendChild(l); };
+  pre(window.BK_V.img, 'image'); pre(window.BK_FONT, 'font'); pre('fonts/onest-400.woff2', 'font'); pre('fonts/onest-700.woff2', 'font');
 })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script>document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=' + window.BK_FONT + '&family=Onest:wght@400;500;600;700&display=swap">');</script>
+<style>@font-face{font-family:"Onest";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/onest-400.woff2) format("woff2")}@font-face{font-family:"Onest";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/onest-600.woff2) format("woff2")}@font-face{font-family:"Onest";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/onest-700.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-weight:900;font-style:normal;font-display:swap;src:url(fonts/playfair-900.woff2) format("woff2")}@font-face{font-family:"Cormorant Garamond";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/cormorant-700.woff2) format("woff2")}@font-face{font-family:"PT Serif";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/ptserif-700.woff2) format("woff2")}</style>
 <style>
 :root{--bg:#F5F9FE;--ink:#0D2A57;--mute:#4B5E7E;--accent:#2457C5;--line:#BFD3EE;--gold:#B58C47;--card:#fff;--display:"Playfair Display",Georgia,serif;--dw:900;--btnr:999px}
 :root[data-d="2"]{--bg:#fff;--ink:#0B1F45;--mute:#4A5872;--accent:#133D9A;--line:#C3D6E6;--gold:#1C8CA8;--display:"Cormorant Garamond",Georgia,serif;--dw:700;--btnr:8px}
@@ -60,7 +63,8 @@ html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Onest,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 :root[data-d="1"] body{background:radial-gradient(90% 50% at 85% 45%,#DCE9FA 0,#DCE9FA00 70%),linear-gradient(180deg,#fff,#EEF4FC)}
 :root[data-d="2"] body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18' viewBox='0 0 36 18'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.6' stroke-width='1.1'%3E%3Crect x='12' y='3' width='12' height='12'/%3E%3Crect x='12' y='3' width='12' height='12' transform='rotate(45 18 9)'/%3E%3C/g%3E%3C/svg%3E") 0 0/36px 18px repeat-x,linear-gradient(#133D9A,#133D9A) 0 0/100% 18px no-repeat,linear-gradient(180deg,#fff 30%,#EEF5F8)}
-:root[data-d="3"] body{background:linear-gradient(180deg,#F4F7FBe8,#F4F7FBe0 45%,#F4F7FBf6),url(img/map2.webp) center/cover no-repeat,#F4F7FB}
+:root[data-d="3"] body{background:#F4F7FB}
+:root[data-d="3"].ready body{background:linear-gradient(180deg,#F4F7FBe8,#F4F7FBe0 45%,#F4F7FBf6),url(img/map2.webp) center/cover no-repeat,#F4F7FB}
 p,h1,h2,ul{margin:0}
 
 .screen{min-height:var(--vh);max-width:460px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(10px,1.6svh,15px);padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
@@ -178,11 +182,14 @@ h1{font-family:var(--display);font-weight:var(--dw);font-size:clamp(25px,7.1vw,3
 <main class="screen">
   <p class="chip"><b>10-YANVAR</b> | ONLAYN TAQDIMOT</p>
   <h1 id="hook">2027-yilni qaysi kitob bilan boshlashni bilmayapsizmi?</h1>
+  <script>document.getElementById('hook').textContent = window.BK_V.hook;</script>
   <p class="lead"><b>«Biz&nbsp;kimmiz?»</b> kitobining uchinchi nashri bilan muallifning o‘zidan tanishing!</p>
 
   <div class="mid">
   <div class="art">
-    <img id="heroImg" alt="«Biz kimmiz?» kitobining uchinchi nashri" width="600" height="883" decoding="async" fetchpriority="high">
+    <img id="heroImg" alt="«Biz kimmiz?» kitobining uchinchi nashri" width="600" height="883" fetchpriority="high">
+    <script>{ const v = window.BK_V, im = document.getElementById('heroImg'); im.width = v.w; im.height = v.h;
+      im.style.backgroundImage = 'url(data:image/webp;base64,' + v.lq + ')'; im.style.backgroundSize = 'cover'; im.src = v.img; }</script>
     <p class="plate"><span>kitob muallifi</span><b>Xojiakbar Ibrohim</b></p>
     <div class="datecard" aria-hidden="true"><b>10</b><span>yanvar<br>soat 20:00</span></div>
   </div>
@@ -200,8 +207,6 @@ h1{font-family:var(--display);font-weight:var(--dw);font-size:clamp(25px,7.1vw,3
     (() => {
       const v = window.BK_V; if (!v) return;
       const im = document.getElementById('heroImg');
-      im.width = v.w; im.height = v.h; im.src = v.img;
-      document.getElementById('hook').textContent = v.hook;
       document.getElementById('pts').innerHTML = v.pts.map(t => '<li>' + t + '</li>').join('');
             const card = document.querySelector('.datecard'), plate = document.querySelector('.plate');
       if (window.BK_D !== '1') {
@@ -258,7 +263,7 @@ h1{font-family:var(--display);font-weight:var(--dw);font-size:clamp(25px,7.1vw,3
   };
   fit();
   addEventListener('resize', fit);
-  addEventListener('load', fit);
+  addEventListener('load', () => { fit(); root.classList.add('ready'); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 })();
 </script>
